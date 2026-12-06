@@ -23,7 +23,41 @@ python run_pipeline.py --model gemini --gemini-model gemini-2.5-flash --per-leve
 ```
 Interrupted? Run the same command again: answered calls are read from `llm_cache.jsonl`.
 Another model: add a class with `ask(prompt, image_path=None, meta=None) -> str | None` to `vtf/models.py`.
+## Real results (`gemini-3.5-flash-lite`)
 
+> **Important:** `results_mock/` contains **simulated** offline demo numbers (NOT a real AI run). All numbers below are **real Gemini results** (`results_lite/`, run on 2026-12-06).
+
+**Command run:** `python run_pipeline.py --model gemini --gemini-model gemini-3.5-flash-lite --per-level 8 --out results_lite`
+
+- **Total evaluated:** 80 charts (10 difficulty levels × 8 charts/level) | **0 API failures** | **Verifier pass rate: `1.0` (100%)**
+- **Overall accuracy:** Main task **90% (72/80)** | Perception **92.5% (74/80)** | Text table reasoning **86% (69/80)**
+- **Easy vs hard (main task):** **96%** on easy charts (levels 1–3, n=24) vs **79%** on hard charts (levels 8–10, n=24)
+- **Easy vs hard (perception probe):** **96%** on easy vs **88%** on hard charts
+- **Failure level (search / sweep):** `None / None` (no level dropped below 75% accuracy)
+- **Diagnosed failure causes (8 total):** `visual_reasoning_fail`: **6 (75%)**, `shortcut_guess`: **2 (25%)**
+- **Question types:** Hardest `count_above` (**40%**); easiest `tallest` (**100%**)
+
+| Level | n | Perception | Main task | Text reasoning | Pair consistency |
+|---:|---:|---:|---:|---:|---:|
+| 1 | 8 | 1.000 | 1.000 | 0.750 | 1.000 |
+| 2 | 8 | 1.000 | 1.000 | 1.000 | 1.000 |
+| 3 | 8 | 0.875 | 0.875 | 0.875 | 0.857 |
+| 4 | 8 | 1.000 | 0.875 | 0.875 | 1.000 |
+| 5 | 8 | 1.000 | 1.000 | 0.625 | 1.000 |
+| 6 | 8 | 1.000 | 1.000 | 0.750 | 1.000 |
+| 7 | 8 | 0.750 | 0.875 | 1.000 | 1.000 |
+| 8 | 8 | 1.000 | 0.875 | 0.875 | 1.000 |
+| 9 | 8 | 0.875 | 0.750 | 1.000 | 0.857 |
+| 10 | 8 | 0.750 | 0.750 | 0.875 | 0.714 |
+
+**Independent pixel validator (`validator_check.json`):**
+- Clean charts wrongly rejected: **0/120**
+- Answer-flip bar swaps detected: **120/120**
+- Bar-error detection rate (axis units, 0–110 scale, tolerance 2.5): 1 = `0.0`, 2 = `0.0`, 3 = `0.317` (**31.7%**), 5 = `1.0`, 8 = `1.0`, 15 = `1.0`
+
+![Weakness map](results_lite/weakness_map.png)
+
+**Evidence files:** `results_lite/report.html` | `results_lite/FINDINGS.md` | `results_lite/accuracy_ci.png` | `results_lite/question_type_map.png` | `results_lite/samples/` | `validator_check.json`
 ## Rubric -> where the evidence is
 | Criterion | What we did | Evidence file |
 |---|---|---|
@@ -43,7 +77,7 @@ Another model: add a class with `ask(prompt, image_path=None, meta=None) -> str 
    number of bars. The answer is recomputed from those measurements and must equal the ground truth.
    Unreadable charts are rejected. Known assumption: y ticks are 20 units apart (an OCR reader would remove it).
    `validator_check.py` measures the verifier itself: in our run it never rejected a clean chart (0/120),
-   detected every injected bar error of 5 axis units or more (100%), detected a 3-unit error 27% of the time, and
+   detected every injected bar error of 5 axis units or more (100%), detected a 3-unit error 31.7% of the time, and
    caught all 120 answer-flipping bar swaps. Its resolution is therefore about 5 units on a 0-110 axis.
 4. **Probes**: A = read every value (perception), Q = the question on the image, C = same data as a text
    table (reasoning), Twin = two bars swapped so the correct answer changes (not for the count question).
@@ -69,4 +103,4 @@ Validate the validator: `python validator_check.py` -> `validator_check.json`.
 - Yes/No questions have a 50% guess rate; read their accuracy against that baseline.
 - The binary search assumes accuracy falls roughly steadily; with few charts per level it can disagree with the
   sweep value (both are reported).
-- Gemini adapter and model name could not be tested from the build environment (no key); check with `--list-models`.
+-  Gemini adapter verified on `gemini-3.5-flash-lite` (2026-12-06, 80 charts, 0 API failures); check other model names with `--list-models`.
