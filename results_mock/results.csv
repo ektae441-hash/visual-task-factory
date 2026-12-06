@@ -1,0 +1,201 @@
+level,seed,n_bars,qtype,question,truth,model_answer,pixel_max_err,A_ok,A_mean_err,Q_ok,Q_parsed,C_ok,twin_ok,same_as_twin,pair_consistent,cause
+1,1000,3,tallest,Which bar is the tallest? Reply ONLY with the exact label.,Papay,Papay,0.7,True,1.0,True,True,True,True,False,1.0,ok
+1,1001,3,shortest,Which bar is the shortest? Reply ONLY with the exact label.,Banan,Banan,0.7,True,0.5,True,True,True,True,False,1.0,ok
+1,1002,3,second_tallest,Which bar is the second tallest? Reply ONLY with the exact label.,Straw,Straw,0.8,True,0.63,True,True,True,True,False,1.0,ok
+1,1003,3,count_above,How many bars have a value above 51? Reply ONLY with a whole number.,2,2,0.7,True,0.9,True,True,True,,False,,ok
+1,1004,3,compare,Is the bar 'Dates' taller than the bar 'Grape'? Reply ONLY with Yes or No.,no,no,0.8,True,0.93,True,True,True,True,False,1.0,ok
+1,1005,3,tallest,Which bar is the tallest? Reply ONLY with the exact label.,Raspb,Raspb,0.9,True,0.67,True,True,True,True,False,1.0,ok
+1,1006,3,shortest,Which bar is the shortest? Reply ONLY with the exact label.,Honey,Honey,0.9,True,0.67,True,True,True,True,False,1.0,ok
+1,1007,3,second_tallest,Which bar is the second tallest? Reply ONLY with the exact label.,Banan,Banan,0.7,True,1.47,True,True,True,True,False,1.0,ok
+1,1008,3,count_above,How many bars have a value above 69? Reply ONLY with a whole number.,1,1,0.8,True,0.83,True,True,True,,False,,ok
+1,1009,3,compare,Is the bar 'Apple' taller than the bar 'Figs'? Reply ONLY with Yes or No.,yes,yes,0.9,True,0.67,True,True,True,True,False,1.0,ok
+1,1010,3,tallest,Which bar is the tallest? Reply ONLY with the exact label.,Cherr,Cherr,0.8,True,0.43,True,True,True,True,False,1.0,ok
+1,1011,3,shortest,Which bar is the shortest? Reply ONLY with the exact label.,Kiwis,Kiwis,0.7,True,0.67,True,True,True,True,False,1.0,ok
+1,1012,3,second_tallest,Which bar is the second tallest? Reply ONLY with the exact label.,Elder,Elder,0.9,True,1.3,True,True,True,True,False,1.0,ok
+1,1013,3,count_above,How many bars have a value above 78? Reply ONLY with a whole number.,1,1,0.8,True,0.27,True,True,True,,False,,ok
+1,1014,3,compare,Is the bar 'Honey' taller than the bar 'Apple'? Reply ONLY with Yes or No.,no,no,0.6,True,1.8,True,True,True,True,False,1.0,ok
+1,1015,3,tallest,Which bar is the tallest? Reply ONLY with the exact label.,Dates,Dates,0.9,True,0.87,True,True,True,True,False,1.0,ok
+1,1016,3,shortest,Which bar is the shortest? Reply ONLY with the exact label.,Tange,Tange,0.8,True,0.63,True,True,True,True,False,1.0,ok
+1,1017,3,second_tallest,Which bar is the second tallest? Reply ONLY with the exact label.,Papay,Papay,0.7,True,0.5,True,True,True,True,False,1.0,ok
+1,1018,3,count_above,How many bars have a value above 58? Reply ONLY with a whole number.,2,2,0.8,True,0.6,True,True,True,,False,,ok
+1,1019,3,compare,Is the bar 'Banan' taller than the bar 'Grape'? Reply ONLY with Yes or No.,yes,yes,0.9,True,0.53,True,True,True,True,False,1.0,ok
+2,2000,4,tallest,Which bar is the tallest? Reply ONLY with the exact label.,Banana,Banana,0.9,False,4.98,True,True,True,True,False,1.0,ok
+2,2001,4,shortest,Which bar is the shortest? Reply ONLY with the exact label.,Apples,Apples,0.9,True,1.7,True,True,True,True,False,1.0,ok
+2,2002,4,second_tallest,Which bar is the second tallest? Reply ONLY with the exact label.,Apples,Apples,0.8,True,1.93,True,True,True,True,False,1.0,ok
+2,2003,4,count_above,How many bars have a value above 61? Reply ONLY with a whole number.,2,2,0.9,True,2.88,True,True,True,,False,,ok
+2,2004,4,compare,Is the bar 'Strawb' taller than the bar 'Figs'? Reply ONLY with Yes or No.,no,no,0.8,True,1.98,True,True,True,True,False,1.0,ok
+2,2005,4,tallest,Which bar is the tallest? Reply ONLY with the exact label.,Quince,Quince,0.7,True,1.15,True,True,True,True,False,1.0,ok
+2,2006,4,shortest,Which bar is the shortest? Reply ONLY with the exact label.,Cherri,Cherri,1.0,True,1.9,True,True,True,True,False,1.0,ok
+2,2007,4,second_tallest,Which bar is the second tallest? Reply ONLY with the exact label.,Raspbe,Raspbe,0.9,True,1.2,True,True,True,True,False,1.0,ok
+2,2008,4,count_above,How many bars have a value above 82? Reply ONLY with a whole number.,1,1,1.0,True,3.47,True,True,True,,False,,ok
+2,2009,4,compare,Is the bar 'Kiwis' taller than the bar 'Apples'? Reply ONLY with Yes or No.,no,no,0.8,False,2.37,True,True,True,True,False,1.0,ok
+2,2010,4,tallest,Which bar is the tallest? Reply ONLY with the exact label.,Quince,Quince,0.8,True,1.85,True,True,True,True,False,1.0,ok
+2,2011,4,shortest,Which bar is the shortest? Reply ONLY with the exact label.,Cherri,Cherri,0.6,True,2.2,True,True,True,True,False,1.0,ok
+2,2012,4,second_tallest,Which bar is the second tallest? Reply ONLY with the exact label.,Nectar,Nectar,0.7,True,1.85,True,True,True,True,False,1.0,ok
+2,2013,4,count_above,How many bars have a value above 63? Reply ONLY with a whole number.,2,2,0.8,True,2.7,True,True,True,,False,,ok
+2,2014,4,compare,Is the bar 'Mangoe' taller than the bar 'Grapes'? Reply ONLY with Yes or No.,no,no,0.8,True,1.57,True,True,True,True,False,1.0,ok
+2,2015,4,tallest,Which bar is the tallest? Reply ONLY with the exact label.,Elderb,Elderb,0.7,True,1.98,True,True,True,True,False,1.0,ok
+2,2016,4,shortest,Which bar is the shortest? Reply ONLY with the exact label.,Quince,Quince,0.6,True,0.72,True,True,True,True,False,1.0,ok
+2,2017,4,second_tallest,Which bar is the second tallest? Reply ONLY with the exact label.,Grapes,Grapes,0.9,True,1.55,True,True,True,True,False,1.0,ok
+2,2018,4,count_above,How many bars have a value above 80? Reply ONLY with a whole number.,1,1,1.0,True,1.35,True,True,True,,False,,ok
+2,2019,4,compare,Is the bar 'Honeyd' taller than the bar 'Raspbe'? Reply ONLY with Yes or No.,yes,yes,0.8,True,3.15,True,True,True,True,False,1.0,ok
+3,3000,5,tallest,Which bar is the tallest? Reply ONLY with the exact label.,Lemons,Lemons,1.0,False,3.72,True,True,True,True,False,1.0,ok
+3,3001,5,shortest,Which bar is the shortest? Reply ONLY with the exact label.,Figs,Figs,0.8,True,0.62,True,True,True,True,False,1.0,ok
+3,3002,5,second_tallest,Which bar is the second tallest? Reply ONLY with the exact label.,Nectari,Nectari,0.9,True,2.26,True,True,True,True,False,1.0,ok
+3,3003,5,count_above,How many bars have a value above 38? Reply ONLY with a whole number.,4,4,0.8,False,4.26,True,True,True,,False,,ok
+3,3004,5,compare,Is the bar 'Grapes' taller than the bar 'Nectari'? Reply ONLY with Yes or No.,yes,yes,1.1,False,3.04,True,True,True,False,True,0.0,ok
+3,3005,5,tallest,Which bar is the tallest? Reply ONLY with the exact label.,Honeyde,Honeyde,0.8,False,3.36,True,True,True,True,False,1.0,ok
+3,3006,5,shortest,Which bar is the shortest? Reply ONLY with the exact label.,Kiwis,Kiwis,1.0,True,2.16,True,True,True,True,False,1.0,ok
+3,3007,5,second_tallest,Which bar is the second tallest? Reply ONLY with the exact label.,Nectari,Nectari,0.7,True,1.38,True,True,True,True,False,1.0,ok
+3,3008,5,count_above,How many bars have a value above 72? Reply ONLY with a whole number.,1,1,0.8,False,4.04,True,True,True,,False,,ok
+3,3009,5,compare,Is the bar 'Quinces' taller than the bar 'Mangoes'? Reply ONLY with Yes or No.,no,no,0.8,True,4.2,True,True,True,True,False,1.0,ok
+3,3010,5,tallest,Which bar is the tallest? Reply ONLY with the exact label.,Strawbe,Strawbe,0.9,False,2.96,True,True,True,True,False,1.0,ok
+3,3011,5,shortest,Which bar is the shortest? Reply ONLY with the exact label.,Oranges,Oranges,1.0,False,2.48,True,True,True,True,False,1.0,ok
+3,3012,5,second_tallest,Which bar is the second tallest? Reply ONLY with the exact label.,Nectari,Nectari,0.9,False,3.36,True,True,True,True,False,1.0,ok
+3,3013,5,count_above,How many bars have a value above 83? Reply ONLY with a whole number.,1,1,0.7,True,2.68,True,True,True,,False,,ok
+3,3014,5,compare,Is the bar 'Honeyde' taller than the bar 'Mangoes'? Reply ONLY with Yes or No.,yes,yes,0.9,True,2.78,True,True,True,True,False,1.0,ok
+3,3015,5,tallest,Which bar is the tallest? Reply ONLY with the exact label.,Lemons,Lemons,1.0,False,4.26,True,True,True,True,False,1.0,ok
+3,3016,5,shortest,Which bar is the shortest? Reply ONLY with the exact label.,Bananas,Bananas,0.9,True,2.22,True,True,True,True,False,1.0,ok
+3,3017,5,second_tallest,Which bar is the second tallest? Reply ONLY with the exact label.,Apples,Apples,0.8,False,3.86,True,True,True,True,False,1.0,ok
+3,3018,5,count_above,How many bars have a value above 38? Reply ONLY with a whole number.,3,3,0.7,False,3.6,True,True,True,,False,,ok
+3,3019,5,compare,Is the bar 'Oranges' taller than the bar 'Papayas'? Reply ONLY with Yes or No.,no,no,1.0,True,3.12,True,True,True,True,False,1.0,ok
+4,4000,7,tallest,Which bar is the tallest? Reply ONLY with the exact label.,Raspber,Raspber,0.7,False,5.46,True,True,True,True,False,1.0,ok
+4,4001,7,shortest,Which bar is the shortest? Reply ONLY with the exact label.,Honeyde,Honeyde,0.8,False,3.57,True,True,True,True,False,1.0,ok
+4,4002,7,second_tallest,Which bar is the second tallest? Reply ONLY with the exact label.,Oranges,Oranges,1.0,False,4.94,True,True,True,True,False,1.0,ok
+4,4003,7,count_above,How many bars have a value above 47? Reply ONLY with a whole number.,5,5,0.8,False,3.46,True,True,True,,False,,ok
+4,4004,7,compare,Is the bar 'Apples' taller than the bar 'Oranges'? Reply ONLY with Yes or No.,no,no,0.6,False,5.33,True,True,False,True,False,1.0,ok
+4,4005,7,tallest,Which bar is the tallest? Reply ONLY with the exact label.,Lemons,Lemons,0.9,False,3.24,True,True,True,True,False,1.0,ok
+4,4006,7,shortest,Which bar is the shortest? Reply ONLY with the exact label.,Mangoes,Mangoes,1.0,False,3.29,True,True,True,True,False,1.0,ok
+4,4007,7,second_tallest,Which bar is the second tallest? Reply ONLY with the exact label.,Cherrie,Apples,0.9,False,5.97,False,True,True,True,False,0.0,perception_fail
+4,4008,7,count_above,How many bars have a value above 55? Reply ONLY with a whole number.,3,4,0.7,False,4.31,False,True,True,,False,,perception_fail
+4,4009,7,compare,Is the bar 'Papayas' taller than the bar 'Apples'? Reply ONLY with Yes or No.,yes,yes,0.7,False,3.84,True,True,True,True,False,1.0,ok
+4,4010,7,tallest,Which bar is the tallest? Reply ONLY with the exact label.,Kiwis,Kiwis,0.7,False,6.81,True,True,True,True,False,1.0,ok
+4,4011,7,shortest,Which bar is the shortest? Reply ONLY with the exact label.,Bananas,Bananas,0.9,False,4.06,True,True,True,True,False,1.0,ok
+4,4012,7,second_tallest,Which bar is the second tallest? Reply ONLY with the exact label.,Figs,Figs,0.9,False,2.31,True,True,True,True,False,1.0,ok
+4,4013,7,count_above,How many bars have a value above 38? Reply ONLY with a whole number.,5,5,0.8,False,3.03,True,True,True,,False,,ok
+4,4014,7,compare,Is the bar 'Grapes' taller than the bar 'Figs'? Reply ONLY with Yes or No.,no,no,0.8,False,3.31,True,True,True,True,False,1.0,ok
+4,4015,7,tallest,Which bar is the tallest? Reply ONLY with the exact label.,Quinces,Quinces,0.8,False,4.2,True,True,True,True,False,1.0,ok
+4,4016,7,shortest,Which bar is the shortest? Reply ONLY with the exact label.,Honeyde,Honeyde,1.0,False,4.3,True,True,True,True,False,1.0,ok
+4,4017,7,second_tallest,Which bar is the second tallest? Reply ONLY with the exact label.,Papayas,Papayas,0.8,True,2.63,True,True,True,True,False,1.0,ok
+4,4018,7,count_above,How many bars have a value above 48? Reply ONLY with a whole number.,5,5,0.9,False,3.93,True,True,True,,False,,ok
+4,4019,7,compare,Is the bar 'Dates' taller than the bar 'Nectari'? Reply ONLY with Yes or No.,no,no,1.0,False,3.33,True,True,True,True,False,1.0,ok
+5,5000,8,tallest,Which bar is the tallest? Reply ONLY with the exact label.,Apples,Apples,0.9,False,5.16,True,True,False,True,False,1.0,ok
+5,5001,8,shortest,Which bar is the shortest? Reply ONLY with the exact label.,Raspberr,Tangerin,0.2,False,5.46,False,True,True,False,False,0.0,perception_fail
+5,5002,8,second_tallest,Which bar is the second tallest? Reply ONLY with the exact label.,Apples,Apples,0.9,False,6.95,True,True,True,True,False,1.0,ok
+5,5003,8,count_above,How many bars have a value above 52? Reply ONLY with a whole number.,5,5,0.2,False,3.49,True,True,True,,False,,ok
+5,5004,8,compare,Is the bar 'Mangoes' taller than the bar 'Lemons'? Reply ONLY with Yes or No.,no,no,0.8,False,3.75,True,True,True,True,False,1.0,ok
+5,5005,8,tallest,Which bar is the tallest? Reply ONLY with the exact label.,Tangerin,Tangerin,0.3,False,5.42,True,True,True,True,False,1.0,ok
+5,5006,8,shortest,Which bar is the shortest? Reply ONLY with the exact label.,Cherries,Figs,1.1,False,5.98,False,True,True,False,False,0.0,perception_fail
+5,5007,8,second_tallest,Which bar is the second tallest? Reply ONLY with the exact label.,Dates,Dates,0.9,False,7.84,True,True,True,True,False,1.0,ok
+5,5008,8,count_above,How many bars have a value above 33? Reply ONLY with a whole number.,7,7,0.7,False,3.59,True,True,True,,False,,ok
+5,5009,8,compare,Is the bar 'Kiwis' taller than the bar 'Mangoes'? Reply ONLY with Yes or No.,yes,yes,0.2,False,6.51,True,True,True,True,False,1.0,ok
+5,5010,8,tallest,Which bar is the tallest? Reply ONLY with the exact label.,Quinces,Quinces,0.8,False,6.03,True,True,True,True,False,1.0,ok
+5,5011,8,shortest,Which bar is the shortest? Reply ONLY with the exact label.,Oranges,Cherries,0.9,False,6.5,False,True,True,True,True,0.0,shortcut_guess
+5,5012,8,second_tallest,Which bar is the second tallest? Reply ONLY with the exact label.,Nectarin,Nectarin,0.7,False,7.1,True,True,True,False,False,0.0,ok
+5,5013,8,count_above,How many bars have a value above 39? Reply ONLY with a whole number.,5,6,0.9,False,3.81,False,True,True,,False,,perception_fail
+5,5014,8,compare,Is the bar 'Oranges' taller than the bar 'Elderber'? Reply ONLY with Yes or No.,no,no,0.9,False,3.27,True,True,True,True,False,1.0,ok
+5,5015,8,tallest,Which bar is the tallest? Reply ONLY with the exact label.,Apples,Apples,0.7,False,7.61,True,True,True,False,True,0.0,ok
+5,5016,8,shortest,Which bar is the shortest? Reply ONLY with the exact label.,Grapes,Grapes,0.8,False,7.41,True,True,True,True,False,1.0,ok
+5,5017,8,second_tallest,Which bar is the second tallest? Reply ONLY with the exact label.,Apples,Apples,0.8,False,5.44,True,True,True,True,False,1.0,ok
+5,5018,8,count_above,How many bars have a value above 28? Reply ONLY with a whole number.,7,6,0.8,False,7.27,False,True,True,,False,,perception_fail
+5,5019,8,compare,Is the bar 'Lemons' taller than the bar 'Tangerin'? Reply ONLY with Yes or No.,no,no,0.2,False,3.96,True,True,True,True,False,1.0,ok
+6,6000,9,tallest,Which bar is the tallest? Reply ONLY with the exact label.,Papayas,Papayas,0.5,False,7.96,True,True,True,True,False,1.0,ok
+6,6001,9,shortest,Which bar is the shortest? Reply ONLY with the exact label.,Tangerine,Tangerine,1.4,False,6.84,True,True,True,True,False,1.0,ok
+6,6002,9,second_tallest,Which bar is the second tallest? Reply ONLY with the exact label.,Figs,Figs,0.4,False,6.24,True,True,True,True,False,1.0,ok
+6,6003,9,count_above,How many bars have a value above 72? Reply ONLY with a whole number.,3,4,1.0,False,4.3,False,True,True,,False,,perception_fail
+6,6004,9,compare,Is the bar 'Kiwis' taller than the bar 'Figs'? Reply ONLY with Yes or No.,yes,yes,0.5,False,7.22,True,True,True,True,False,1.0,ok
+6,6005,9,tallest,Which bar is the tallest? Reply ONLY with the exact label.,Papayas,Papayas,1.2,False,6.09,True,True,True,True,False,1.0,ok
+6,6006,9,shortest,Which bar is the shortest? Reply ONLY with the exact label.,Bananas,Bananas,0.6,False,4.96,True,True,True,True,False,1.0,ok
+6,6007,9,second_tallest,Which bar is the second tallest? Reply ONLY with the exact label.,Grapes,Grapes,1.1,False,7.63,True,True,True,True,False,1.0,ok
+6,6008,9,count_above,How many bars have a value above 63? Reply ONLY with a whole number.,5,5,1.1,False,5.54,True,True,True,,False,,ok
+6,6009,9,compare,Is the bar 'Papayas' taller than the bar 'Cherries'? Reply ONLY with Yes or No.,no,no,1.1,False,8.4,True,True,True,True,False,1.0,ok
+6,6010,9,tallest,Which bar is the tallest? Reply ONLY with the exact label.,Dates,Dates,0.9,False,7.42,True,True,False,True,False,1.0,ok
+6,6011,9,shortest,Which bar is the shortest? Reply ONLY with the exact label.,Honeydew,Honeydew,1.0,False,8.46,True,True,True,False,True,0.0,ok
+6,6012,9,second_tallest,Which bar is the second tallest? Reply ONLY with the exact label.,Mangoes,Tangerine,1.1,False,6.59,False,True,False,True,False,0.0,perception_fail
+6,6013,9,count_above,How many bars have a value above 30? Reply ONLY with a whole number.,5,4,0.9,False,5.42,False,True,True,,False,,perception_fail
+6,6014,9,compare,Is the bar 'Tangerine' taller than the bar 'Cherries'? Reply ONLY with Yes or No.,no,no,1.2,False,6.99,True,True,False,True,False,1.0,ok
+6,6015,9,tallest,Which bar is the tallest? Reply ONLY with the exact label.,Grapes,Grapes,1.1,False,6.32,True,True,True,True,False,1.0,ok
+6,6016,9,shortest,Which bar is the shortest? Reply ONLY with the exact label.,Elderberr,Elderberr,0.5,False,8.12,True,True,True,False,True,0.0,ok
+6,6017,9,second_tallest,Which bar is the second tallest? Reply ONLY with the exact label.,Mangoes,Apples,0.5,False,9.59,False,True,True,True,True,0.0,shortcut_guess
+6,6018,9,count_above,How many bars have a value above 82? Reply ONLY with a whole number.,1,1,1.0,False,6.83,True,True,True,,False,,ok
+6,6019,9,compare,Is the bar 'Apples' taller than the bar 'Mangoes'? Reply ONLY with Yes or No.,no,no,1.1,False,5.67,True,True,True,True,False,1.0,ok
+7,7000,10,tallest,Which bar is the tallest? Reply ONLY with the exact label.,Apples,Apples,1.2,False,10.92,True,True,True,True,False,1.0,ok
+7,7001,10,shortest,Which bar is the shortest? Reply ONLY with the exact label.,Strawberri,Strawberri,1.1,True,4.55,True,True,True,True,False,1.0,ok
+7,7002,10,second_tallest,Which bar is the second tallest? Reply ONLY with the exact label.,Apples,Apples,1.3,False,9.61,True,True,True,True,False,1.0,ok
+7,7003,10,count_above,How many bars have a value above 42? Reply ONLY with a whole number.,7,7,0.5,False,8.48,True,True,True,,False,,ok
+7,7004,10,compare,Is the bar 'Bananas' taller than the bar 'Quinces'? Reply ONLY with Yes or No.,no,no,1.3,False,3.7,True,True,True,True,False,1.0,ok
+7,7005,10,tallest,Which bar is the tallest? Reply ONLY with the exact label.,Strawberri,Strawberri,1.3,False,7.85,True,True,True,True,False,1.0,ok
+7,7006,10,shortest,Which bar is the shortest? Reply ONLY with the exact label.,Strawberri,Raspberrie,1.3,False,7.63,False,True,True,False,False,0.0,perception_fail
+7,7007,10,second_tallest,Which bar is the second tallest? Reply ONLY with the exact label.,Mangoes,Figs,1.3,False,7.36,False,True,True,True,False,0.0,perception_fail
+7,7008,10,count_above,How many bars have a value above 58? Reply ONLY with a whole number.,3,3,1.0,False,9.64,True,True,True,,False,,ok
+7,7009,10,compare,Is the bar 'Quinces' taller than the bar 'Apples'? Reply ONLY with Yes or No.,no,no,1.3,False,5.6,True,True,True,True,False,1.0,ok
+7,7010,10,tallest,Which bar is the tallest? Reply ONLY with the exact label.,Apples,Apples,1.3,False,8.3,True,True,True,False,False,0.0,ok
+7,7011,10,shortest,Which bar is the shortest? Reply ONLY with the exact label.,Papayas,Papayas,1.2,False,9.72,True,True,True,False,True,0.0,ok
+7,7012,10,second_tallest,Which bar is the second tallest? Reply ONLY with the exact label.,Oranges,Dates,1.3,False,8.98,False,True,True,False,False,0.0,perception_fail
+7,7013,10,count_above,How many bars have a value above 44? Reply ONLY with a whole number.,5,5,1.2,False,9.03,True,True,True,,False,,ok
+7,7014,10,compare,Is the bar 'Mangoes' taller than the bar 'Strawberri'? Reply ONLY with Yes or No.,yes,yes,1.3,False,7.93,True,True,True,True,False,1.0,ok
+7,7015,10,tallest,Which bar is the tallest? Reply ONLY with the exact label.,Bananas,Honeydew,1.1,False,6.21,False,True,True,False,False,0.0,perception_fail
+7,7016,10,shortest,Which bar is the shortest? Reply ONLY with the exact label.,Elderberri,Elderberri,1.3,False,9.35,True,True,True,True,False,1.0,ok
+7,7017,10,second_tallest,Which bar is the second tallest? Reply ONLY with the exact label.,Quinces,Quinces,0.5,False,9.17,True,True,True,True,False,1.0,ok
+7,7018,10,count_above,How many bars have a value above 72? Reply ONLY with a whole number.,2,3,1.4,False,7.1,False,True,True,,False,,perception_fail
+7,7019,10,compare,Is the bar 'Bananas' taller than the bar 'Tangerines'? Reply ONLY with Yes or No.,yes,yes,1.3,False,11.21,True,True,True,True,False,1.0,ok
+8,8000,12,tallest,Which bar is the tallest? Reply ONLY with the exact label.,Dates,Quinces,1.4,False,6.49,False,True,True,True,False,0.0,perception_fail
+8,8001,12,shortest,Which bar is the shortest? Reply ONLY with the exact label.,Nectarines,Grapes,0.5,False,9.63,False,True,True,True,True,0.0,shortcut_guess
+8,8002,12,second_tallest,Which bar is the second tallest? Reply ONLY with the exact label.,Strawberri,Oranges,1.3,False,14.76,False,True,True,False,False,0.0,perception_fail
+8,8003,12,count_above,How many bars have a value above 36? Reply ONLY with a whole number.,10,10,1.4,False,7.59,True,True,True,,False,,ok
+8,8004,12,compare,Is the bar 'Elderberri' taller than the bar 'Lemons'? Reply ONLY with Yes or No.,yes,yes,1.4,False,12.13,True,True,True,True,False,1.0,ok
+8,8005,12,tallest,Which bar is the tallest? Reply ONLY with the exact label.,Honeydew,Honeydew,0.6,False,6.64,True,True,True,True,False,1.0,ok
+8,8006,12,shortest,Which bar is the shortest? Reply ONLY with the exact label.,Elderberri,Papayas,1.3,False,6.37,False,True,True,False,True,0.0,shortcut_guess
+8,8007,12,second_tallest,Which bar is the second tallest? Reply ONLY with the exact label.,Nectarines,Grapes,1.3,False,10.12,False,True,True,True,True,0.0,shortcut_guess
+8,8008,12,count_above,How many bars have a value above 48? Reply ONLY with a whole number.,7,4,1.3,False,12.71,False,True,True,,False,,perception_fail
+8,8009,12,compare,Is the bar 'Papayas' taller than the bar 'Oranges'? Reply ONLY with Yes or No.,yes,yes,0.5,False,12.73,True,True,True,True,False,1.0,ok
+8,8010,12,tallest,Which bar is the tallest? Reply ONLY with the exact label.,Honeydew,Raspberrie,1.3,False,11.56,False,True,True,False,False,0.0,perception_fail
+8,8011,12,second_tallest,Which bar is the second tallest? Reply ONLY with the exact label.,Apples,Quinces,1.3,False,7.57,False,True,True,False,False,0.0,perception_fail
+8,8012,12,second_tallest,Which bar is the second tallest? Reply ONLY with the exact label.,Kiwis,Figs,1.1,False,5.62,False,True,True,True,False,0.0,perception_fail
+8,8013,12,count_above,How many bars have a value above 40? Reply ONLY with a whole number.,10,10,1.3,False,10.51,True,True,True,,False,,ok
+8,8014,12,compare,Is the bar 'Dates' taller than the bar 'Grapes'? Reply ONLY with Yes or No.,no,no,1.2,False,11.92,True,True,True,False,True,0.0,ok
+8,8015,12,tallest,Which bar is the tallest? Reply ONLY with the exact label.,Figs,Figs,1.4,False,15.83,True,True,True,False,False,0.0,ok
+8,8016,12,shortest,Which bar is the shortest? Reply ONLY with the exact label.,Apples,Apples,1.2,False,6.55,True,True,True,False,False,0.0,ok
+8,8017,12,second_tallest,Which bar is the second tallest? Reply ONLY with the exact label.,Oranges,Tangerines,0.5,False,9.53,False,True,True,False,False,0.0,perception_fail
+8,8018,12,count_above,How many bars have a value above 51? Reply ONLY with a whole number.,8,8,0.5,False,10.78,True,True,True,,False,,ok
+8,8019,12,compare,Is the bar 'Oranges' taller than the bar 'Cherries'? Reply ONLY with Yes or No.,yes,yes,1.4,False,11.15,True,True,True,False,True,0.0,ok
+9,9000,13,tallest,Which bar is the tallest? Reply ONLY with the exact label.,Kiwis,Kiwis,1.5,False,9.82,True,True,True,False,True,0.0,ok
+9,9001,13,shortest,Which bar is the shortest? Reply ONLY with the exact label.,Strawberrie,Strawberrie,1.4,False,9.96,True,True,True,False,False,0.0,ok
+9,9002,13,second_tallest,Which bar is the second tallest? Reply ONLY with the exact label.,Figs,Papayas,0.5,False,11.41,False,True,True,False,False,0.0,perception_fail
+9,9003,13,count_above,How many bars have a value above 33? Reply ONLY with a whole number.,11,10,1.5,False,12.48,False,True,True,,False,,perception_fail
+9,9004,13,compare,Is the bar 'Elderberrie' taller than the bar 'Quinces'? Reply ONLY with Yes or No.,no,no,1.4,False,13.1,True,True,True,True,False,1.0,ok
+9,9005,13,tallest,Which bar is the tallest? Reply ONLY with the exact label.,Quinces,Quinces,1.5,False,10.75,True,True,True,True,False,1.0,ok
+9,9006,13,shortest,Which bar is the shortest? Reply ONLY with the exact label.,Lemons,Strawberrie,1.3,False,11.69,False,True,True,True,False,0.0,perception_fail
+9,9007,13,second_tallest,Which bar is the second tallest? Reply ONLY with the exact label.,Bananas,Nectarines,2.2,False,14.85,False,True,True,False,False,0.0,perception_fail
+9,9008,13,count_above,How many bars have a value above 79? Reply ONLY with a whole number.,4,5,1.4,False,6.0,False,True,True,,False,,perception_fail
+9,9009,13,compare,Is the bar 'Cherries' taller than the bar 'Raspberries'? Reply ONLY with Yes or No.,yes,yes,1.3,False,12.4,True,True,True,True,False,1.0,ok
+9,9010,13,tallest,Which bar is the tallest? Reply ONLY with the exact label.,Honeydew,Honeydew,1.3,False,10.35,True,True,True,False,False,0.0,ok
+9,9011,13,second_tallest,Which bar is the second tallest? Reply ONLY with the exact label.,Tangerines,Tangerines,0.5,False,14.31,True,True,True,True,False,1.0,ok
+9,9012,13,second_tallest,Which bar is the second tallest? Reply ONLY with the exact label.,Mangoes,Grapes,0.8,False,10.24,False,True,True,False,True,0.0,shortcut_guess
+9,9013,13,count_above,How many bars have a value above 58? Reply ONLY with a whole number.,8,9,0.5,False,11.2,False,True,True,,False,,perception_fail
+9,9014,13,compare,Is the bar 'Kiwis' taller than the bar 'Apples'? Reply ONLY with Yes or No.,yes,no,1.4,False,11.24,False,True,True,True,True,0.0,shortcut_guess
+9,9015,13,tallest,Which bar is the tallest? Reply ONLY with the exact label.,Lemons,Elderberrie,1.2,False,7.52,False,True,True,False,False,0.0,perception_fail
+9,9016,13,shortest,Which bar is the shortest? Reply ONLY with the exact label.,Cherries,Papayas,1.3,False,14.22,False,True,True,True,True,0.0,shortcut_guess
+9,9017,13,second_tallest,Which bar is the second tallest? Reply ONLY with the exact label.,Mangoes,Mangoes,1.3,False,11.11,True,True,True,False,False,0.0,ok
+9,9018,13,count_above,How many bars have a value above 29? Reply ONLY with a whole number.,10,10,0.5,False,11.12,True,True,True,,False,,ok
+9,9019,13,compare,Is the bar 'Apples' taller than the bar 'Lemons'? Reply ONLY with Yes or No.,yes,yes,1.3,False,11.98,True,True,True,True,False,1.0,ok
+10,10000,14,tallest,Which bar is the tallest? Reply ONLY with the exact label.,Figs,Figs,0.6,False,8.46,True,True,True,True,False,1.0,ok
+10,10001,14,shortest,Which bar is the shortest? Reply ONLY with the exact label.,Dates,Nectarines,1.4,False,13.29,False,True,True,False,True,0.0,shortcut_guess
+10,10002,14,second_tallest,Which bar is the second tallest? Reply ONLY with the exact label.,Raspberries,Dates,0.6,False,11.49,False,True,True,False,False,0.0,perception_fail
+10,10003,14,count_above,How many bars have a value above 63? Reply ONLY with a whole number.,7,4,0.3,False,9.86,False,True,True,,False,,perception_fail
+10,10004,14,compare,Is the bar 'Quinces' taller than the bar 'Honeydew'? Reply ONLY with Yes or No.,no,no,0.7,False,11.93,True,True,True,True,False,1.0,ok
+10,10005,14,tallest,Which bar is the tallest? Reply ONLY with the exact label.,Mangoes,Cherries,1.3,False,9.9,False,True,True,False,False,0.0,perception_fail
+10,10006,14,shortest,Which bar is the shortest? Reply ONLY with the exact label.,Kiwis,Honeydew,0.5,False,12.54,False,True,True,False,True,0.0,shortcut_guess
+10,10007,14,second_tallest,Which bar is the second tallest? Reply ONLY with the exact label.,Tangerines,Cherries,0.4,False,15.31,False,True,True,True,True,0.0,shortcut_guess
+10,10008,14,count_above,How many bars have a value above 65? Reply ONLY with a whole number.,4,5,1.3,False,13.21,False,True,True,,False,,perception_fail
+10,10009,14,compare,Is the bar 'Papayas' taller than the bar 'Lemons'? Reply ONLY with Yes or No.,yes,yes,1.2,False,12.12,True,True,True,True,False,1.0,ok
+10,10010,14,tallest,Which bar is the tallest? Reply ONLY with the exact label.,Raspberries,Mangoes,1.5,False,11.21,False,True,True,True,True,0.0,shortcut_guess
+10,10011,14,shortest,Which bar is the shortest? Reply ONLY with the exact label.,Lemons,Strawberries,1.4,False,14.06,False,True,True,False,False,0.0,perception_fail
+10,10012,14,second_tallest,Which bar is the second tallest? Reply ONLY with the exact label.,Strawberries,Dates,0.7,False,12.88,False,True,True,False,False,0.0,perception_fail
+10,10013,14,count_above,How many bars have a value above 40? Reply ONLY with a whole number.,8,9,0.3,False,11.24,False,True,True,,False,,perception_fail
+10,10014,14,compare,Is the bar 'Lemons' taller than the bar 'Tangerines'? Reply ONLY with Yes or No.,no,no,2.4,False,13.31,True,True,True,True,False,1.0,ok
+10,10015,14,tallest,Which bar is the tallest? Reply ONLY with the exact label.,Papayas,Figs,0.6,False,15.21,False,True,True,False,False,0.0,perception_fail
+10,10016,14,shortest,Which bar is the shortest? Reply ONLY with the exact label.,Kiwis,Figs,1.3,False,8.09,False,True,True,True,True,0.0,shortcut_guess
+10,10017,14,second_tallest,Which bar is the second tallest? Reply ONLY with the exact label.,Lemons,Lemons,0.4,False,12.04,True,True,True,False,True,0.0,ok
+10,10018,14,count_above,How many bars have a value above 78? Reply ONLY with a whole number.,2,0,0.7,False,12.16,False,True,True,,False,,perception_fail
+10,10019,14,compare,Is the bar 'Elderberries' taller than the bar 'Bananas'? Reply ONLY with Yes or No.,yes,yes,1.3,False,10.82,True,True,True,True,False,1.0,ok

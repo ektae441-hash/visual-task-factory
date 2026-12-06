@@ -1,0 +1,310 @@
+{"k": "bacb4c4f5966789dd57ca2f83ae4919d49f968d4", "v": "{\"Papay\": 87.1, \"Dates\": 60.9, \"Orang\": 34.5}"}
+{"k": "36314a9420cacbc36a84cac56435cb63cc71b3ef", "v": "Papay"}
+{"k": "7b8a89433e339fa0c2e0318ad9d3442230991a57", "v": "Papay"}
+{"k": "1a3e8da380a87060b26bff9d96762f96a9613f56", "v": "Dates"}
+{"k": "b55855aaa2af78f1e50aee6bd8a1a3583fab76cb", "v": "```json\n{\"Banan\": 31.7, \"Grape\": 63.8, \"Cherr\": 91.1}\n```"}
+{"k": "279f12dbd48bc999c23d3081f358b1ab3f0f7ab1", "v": "Banan"}
+{"k": "2b3d8ed948fc29e17209291a9dabe3b84411d841", "v": "Banan"}
+{"k": "656f069fe2c057136f062b3d1d516f59bfc18e53", "v": "Grape"}
+{"k": "1660c76f028eebb832ad998c06e481cf18689353", "v": "```json\n{\"Straw\": 58, \"Papay\": 25.8, \"Honey\": 82.9}\n```"}
+{"k": "585bc8c65ffb665b74149aa6dd52da489e36eb78", "v": "Straw"}
+{"k": "4d3f15ca03caf47d07a8a263f9570aaa26cf19ce", "v": "Papay"}
+{"k": "efb07ab87d525ea1685abb77cdb239437a1e7d15", "v": "Honey"}
+{"k": "e56b9e50aa7a0b2d8659010e95c7d4400d4f9b41", "v": "```json\n{\"Raspb\": 94.4, \"Necta\": 35.8, \"Honey\": 66.1}\n```"}
+{"k": "c672ff0e94c588d6957f8f95dea04992c588e1aa", "v": "2"}
+{"k": "4dd85471078a5e2a01f7cdfed357eba11f309c65", "v": "2"}
+{"k": "65c4a480b90af7dea11bab43e6b1a94c2a346b4e", "v": "{\"Papay\": 57.9, \"Dates\": 66.8, \"Grape\": 95.5}"}
+{"k": "d217160732a2f7a5ed6449e645d06123629bae2f", "v": "No"}
+{"k": "4fee3500b8396fac47fa6ee60d19a8b77476b91f", "v": "No"}
+{"k": "14a99b88850e6bc8e2a8163fe4cfa58a7fb90440", "v": "Yes"}
+{"k": "34b861f5ba4d77bc3daf0295b5f6a39b942f56a9", "v": "```json\n{\"Raspb\": 97.5, \"Orang\": 42.8, \"Papay\": 68.3}\n```"}
+{"k": "35fff902dfad3ae190aa6a1973fd21d273a2e524", "v": "Raspb"}
+{"k": "49db10c59549bbf3b15ffece9d4de916484e371a", "v": "Raspb"}
+{"k": "a9f594ebd57cb37b8eb46fb60b4079b3bb5e4c7e", "v": "Papay"}
+{"k": "4fc07f2a7ee6ef5294c5461a1642d8eab7707a85", "v": "```json\n{\"Necta\": 88.9, \"Banan\": 62.2, \"Honey\": 23.8}\n```"}
+{"k": "9bfde64668a415d85e1391b58fb1fb2b5636268a", "v": "Honey"}
+{"k": "f8f5c81e0fbe1b6c0387ec4f3929af57db6ed5f6", "v": "Honey"}
+{"k": "1ebbf94e1b4d24e452b675b3648fcf7d81a19251", "v": "Banan"}
+{"k": "aebabf489804416a761456d19f5cc0812f81ce33", "v": "```json\n{\"Banan\": 66.4, \"Figs\": 52.8, \"Lemon\": 94.8}\n```"}
+{"k": "299d606973d96e42b65c3230ab958beaf91ee0f2", "v": "Banan"}
+{"k": "993b6685da55e8844819faef6bd77a724e695133", "v": "Figs"}
+{"k": "6c88814dae8a85fbf940d3679a45b0d1c32800f6", "v": "Lemon"}
+{"k": "1c2c2cbc3277b5d0f81e1c27eece295c98a94e45", "v": "```json\n{\"Quince\": 58.2, \"Banana\": 96.7, \"Raspbe\": 53.6, \"Orange\": 70.6}\n```"}
+{"k": "16b23043cd27c853e0b9203afd43ccd4a7a82920", "v": "Banana"}
+{"k": "37ac38807f0761db7c4ebb5cb9ec782ef966b9a1", "v": "Banana"}
+{"k": "1f15902d05f0fb4584e7c78a1ba3f06f90980fd1", "v": "Orange"}
+{"k": "9ff4910a79f6f875e70ae52aa2f240da416f4be8", "v": "```json\n{\"Apples\": 43.6, \"Nectar\": 93, \"Banana\": 60.8, \"Raspbe\": 67.9}\n```"}
+{"k": "1fabba958083e97881e4de8abaf099edfa210dbe", "v": "Apples"}
+{"k": "effdfea1d4f866bea00844e26d94d7bf16c50762", "v": "Apples"}
+{"k": "f6d7cc9ec8591b3ac1e0be0fbdf37280c15a8926", "v": "Banana"}
+{"k": "2066d4847bfdd03626e0244dfa46a79db4302a3f", "v": "```json\n{\"Apples\": 67.8, \"Strawb\": 92.8, \"Mangoe\": 27.1, \"Orange\": 20.4}\n```"}
+{"k": "e1df4e4ed9105109b9c3887cca2c6f27f29bc4e2", "v": "Apples"}
+{"k": "baa84b5f7f5eeffd473705fd0747825cd1658b3f", "v": "Apples"}
+{"k": "d3e79efcde707157a06d3e4421faedd4bdc44be5", "v": "Strawb"}
+{"k": "bf5400167dfb1f0fe7ff17a2fb1aa621bcafab4f", "v": "```json\n{\"Dates\": 68.2, \"Honeyd\": 53.9, \"Lemons\": 53.2, \"Elderb\": 93.4}\n```"}
+{"k": "c7c03a9af06187d5c73f8e64de02744294f38127", "v": "2"}
+{"k": "9c05926274ab89ff5aa7b3a24f587a2f4c1c546d", "v": "2"}
+{"k": "fd1788f9d630b40ae359c99a48bd35972675365c", "v": "```json\n{\"Strawb\": 48.6, \"Apples\": 82.1, \"Grapes\": 36.4, \"Figs\": 59.9}\n```"}
+{"k": "e86558027c4a00f1c65a1065e9aa866bbd6df594", "v": "No"}
+{"k": "45859ee3757d5cdf0b9cb467c714341ab7c2c6a8", "v": "No"}
+{"k": "5c355d9c78d0bb338edbd73122d48111ee247c35", "v": "Yes"}
+{"k": "c1d853955bfe99aaf440e6192da51c4e15d99bdc", "v": "```json\n{\"Quince\": 84.2, \"Apples\": 42.3, \"Cherri\": 61.5, \"Honeyd\": 19.1}\n```"}
+{"k": "be65daeb5b9e15011ee2bb81beacd7cca1127a77", "v": "Quince"}
+{"k": "291119302136c90037a58868242281e5e817c69d", "v": "Quince"}
+{"k": "d3da0356e2e2add4e1a6a5e524fb782d5c3fc4ef", "v": "Cherri"}
+{"k": "b22ba5f467a47b0b39cebfbfc2f416e048fccbd4", "v": "```json\n{\"Tanger\": 71.7, \"Orange\": 44, \"Cherri\": 31.7, \"Mangoe\": 98.2}\n```"}
+{"k": "12aa3d14b48a3246f529838af7790e633bf7d4c4", "v": "Cherri"}
+{"k": "b09baa3f7ce338f59195a29d7bfca701009abd39", "v": "Cherri"}
+{"k": "22d0193793e35dc1248a424885772e5da0aaf179", "v": "Orange"}
+{"k": "0235ee8937368f6238bd42fe2a11b5c7551d35ff", "v": "```json\n{\"Grapes\": 67.1, \"Cherri\": 99.5, \"Papaya\": 61.6, \"Raspbe\": 72.6}\n```"}
+{"k": "ba53e0e14252541023ad770d42462c6614996e27", "v": "Raspbe"}
+{"k": "184a72d555b1950019cdc247ea3de47d85abe8e4", "v": "Raspbe"}
+{"k": "bd0f1ce3d0c7ac4d45a4c14c57b33ac4d9c98a9c", "v": "Cherri"}
+{"k": "e4be5c6a8782ed5d43f721ebf8a0bc2a5fce5f1d", "v": "```json\n{\"Elderbe\": 50, \"Lemons\": 93, \"Cherrie\": 22, \"Tangeri\": 37, \"Nectari\": 71}\n```"}
+{"k": "9749caf450761e937d6dace7c030a3bf5ef02780", "v": "Lemons"}
+{"k": "ed88b7fe076e4de3444e7d682c4437ca2dc58b06", "v": "Lemons"}
+{"k": "710c2d3c27ea72b60684588213406f8a08b7366c", "v": "Nectari"}
+{"k": "c39c89c5eb8c90e6a9319f045e6d2e09abf2781f", "v": "```json\n{\"Lemons\": 84.72, \"Quinces\": 56.63, \"Elderbe\": 64.38, \"Figs\": 27.52, \"Oranges\": 45.39}\n```"}
+{"k": "b2708b868cf80cabd21c8edffd379a7de9b73c4b", "v": "Figs"}
+{"k": "5e3243e87d8a2aae8c10fe90f0cb7028730bac4d", "v": "Figs"}
+{"k": "d403cdef75c517c8f29f68a7763f1e9d4f3365ec", "v": "Oranges"}
+{"k": "9166276580549faf437c4d15b6254456aeebb652", "v": "```json\n{\"Grapes\": 49.3, \"Oranges\": 51.3, \"Apples\": 87.5, \"Raspber\": 42.6, \"Nectari\": 66.8}\n```"}
+{"k": "92848bb5381d181af0291267cb9647ab718b3069", "v": "Nectari"}
+{"k": "096e6a0195b92e7465799b571f1b3a879816a54c", "v": "Nectari"}
+{"k": "bcce38ec312fb0c650ad747352c659bfea12fe2a", "v": "Oranges"}
+{"k": "15ddf69aa2d4ca28c928c8275504ad94aec8541e", "v": "```json\n{\"Tangeri\": 69.5, \"Quinces\": 18.0, \"Honeyde\": 60.0, \"Mangoes\": 91.5, \"Elderbe\": 59.5}\n```"}
+{"k": "e127864d91ae5d24731bcc1207be88c8656e4792", "v": "3"}
+{"k": "014ccb9c92bb3459ad7742e306bc56fa102b1198", "v": "4"}
+{"k": "844432b892e2760c00c5772df20a0bd40aa216f6", "v": "{\"Raspber\": 73.1, \"Tangeri\": 16.6, \"Grapes\": 60.7, \"Nectari\": 53.8, \"Bananas\": 96.6}"}
+{"k": "4f19f638001f48a891d81636fbcef1b57c440d43", "v": "Yes"}
+{"k": "dc3a4832686314ce04e2e8a495f764ff70df99a5", "v": "Yes"}
+{"k": "6cfb42fe8d1bb82455a1dfe052426303368af005", "v": "No"}
+{"k": "1c4d121f5ee7dabbd4de5212df15d3bfaf72d5ae", "v": "```json\n{\"Bananas\": 38, \"Oranges\": 62, \"Mangoes\": 54, \"Honeyde\": 82, \"Dates\": 16}\n```"}
+{"k": "c95d692b4e631ede3fdfe16681e1f815dcbd8330", "v": "Honeyde"}
+{"k": "7732913e5923edb8827f4a935c0036afe2070bde", "v": "Honeyde"}
+{"k": "27c46463db800bd2c0958b7bb78ed9cf1cb19056", "v": "Oranges"}
+{"k": "047e8e4a6c255d19c1f006aa59a08ba0685e17b5", "v": "```json\n{\"Strawbe\": 53, \"Dates\": 96, \"Lemons\": 73, \"Kiwis\": 27, \"Figs\": 53}\n```"}
+{"k": "47bf1f6af314b0f177c5621e33494a037799a268", "v": "Kiwis"}
+{"k": "142ebc7123cabe69a6cdec0820a3f66744468a9e", "v": "Kiwis"}
+{"k": "ede60a4db0152b6009275ee6f2defbd5880e298f", "v": "Figs"}
+{"k": "6fa05eaf1b7c522076269b7fb75b09bcfa55014e", "v": "```json\n{\"Nectari\": 73, \"Oranges\": 20, \"Raspber\": 96, \"Grapes\":"}
+{"k": "17a614c639c07f0eca24197310e02c45de921371", "v": "Nectari"}
+{"k": "e584ecd5af10537643d5746b0ab1bbbd300f0037", "v": "Raspber"}
+{"k": "2db2adbfa1690458414aa45ddc1ba679270d994d", "v": "Raspber"}
+{"k": "de12320b6f50e47dea6221abc8b00abe0f32cc55", "v": "```json\n{\"Papayas\": 73.81, \"Tangeri\": 33.35, \"Quinces\": 32.53, \"Nectari\": 31.99, \"Dates\": 34.43, \"Kiwis\": 50.84, \"Raspber\": 92.79}\n```"}
+{"k": "67c5940582aea5bd0ada280c52a276fc1286ecc6", "v": "Raspber"}
+{"k": "a6d02004b500e76321f813c944eb1389d4bb9579", "v": "Raspber"}
+{"k": "061521fead618ee32597b281a12d6eee57607196", "v": "Papayas"}
+{"k": "26f1b41547eeb11118139ee01de65c08752eea92", "v": "```json\n{\"Papayas\": 94, \"Elderbe\": 51, \"Tangeri\": 58, \"Dates\": 61, \"Honeyde\": 41, \"Oranges\": 55, \"Raspber\": 74}\n```"}
+{"k": "48dd9dfd5b7273ea991cf78bbad9e6487d1b46f3", "v": "Honeyde"}
+{"k": "8491d9f6342eb13198513dc66829c8fbf5956a16", "v": "Honeyde"}
+{"k": "9db158e809b12905cf86a3515e6e2ca464d015d9", "v": "Elderbe"}
+{"k": "23620a122e6dde703e3e5e5377e980f6c6a667f0", "v": "```json\n{\"Papayas\": 30.6, \"Quinces\": 41.5, \"Cherrie\": 17.6, \"Apples\": 95.1, \"Dates\": 69.8, \"Oranges\": 74.9, \"Lemons\": 18.9}\n```"}
+{"k": "18e0194b9fe3f40ce47d07459966183c3b7faf35", "v": "Oranges"}
+{"k": "3dccfc0cc33e84aadd02cbe86cde8a0d6be14c6e", "v": "Oranges"}
+{"k": "a21e0233c243acd636e565976218b2d719e56d14", "v": "Apples"}
+{"k": "2554b33e13c22ceb3467572b18a4c609d3696053", "v": "```json\n{\"Honeyde\": 52.0, \"Tangeri\": 56.1, \"Elderbe\": 36.5, \"Apples\": 53.9, \"Papayas\": 95.7, \"Bananas\": 43.0, \"Mangoes\": 75.2}\n```"}
+{"k": "68914fa0fba6bc66fced95fd82eecc8ae67c8fbf", "v": "4"}
+{"k": "3cffd194c15b8cc1d092e705ff1357b70095e274", "v": "5"}
+{"k": "d70d3edeca1c123215b9bfb8f36feaf881c179dc", "v": "{\"Raspber\": 32, \"Nectari\": 25, \"Tangeri\": 80, \"Kiwis\": 33, \"Oranges\": 57, \"Apples\": 42, \"Grapes\": 63}"}
+{"k": "5170998d45bfadd12c92468b3c7ec0b07bed724b", "v": "No"}
+{"k": "79abe11ea68a22bedc4f680c6e10b02795dd199c", "v": "No"}
+{"k": "55f8da45bd10f7cadc416327851a27fc2515b490", "v": "Yes"}
+{"k": "14ef7ffba51a5cf7f3cb0fdde1c0a2aca349b07e", "v": "{\"Honeyde\": 46.5, \"Dates\": 64.2, \"Elderbe\": 49.5, \"Raspber\": 50.3, \"Apples\": 47.8, \"Lemons\": 81.6, \"Oranges\": 28.0}"}
+{"k": "fde928f85344dd8f3cf15f7f9eb5fa870d62c6f3", "v": "Lemons"}
+{"k": "73f9b28a7d5bf7fc1f6bbfd2e5272f8d80458d21", "v": "Lemons"}
+{"k": "c7586ed7848048b481eba0c4badeec76ed51d946", "v": "Dates"}
+{"k": "1fd8ccb0f9d3056fdf1a98d723bfd4112f4d6e5c", "v": "```json\n{\"Strawbe\": 93.36, \"Honeyde\": 73.55, \"Mangoes\": 16.64, \"Oranges\": 60.82, \"Cherrie\": 64.75, \"Raspber\": 22.38, \"Bananas\": 41.52}\n```"}
+{"k": "e5a1ba6a35688682f177577ff3d888b1652117bc", "v": "Mangoes"}
+{"k": "06f651ddd51caa9c36691e571077819ff379bde2", "v": "Mangoes"}
+{"k": "dd4b5d80fbc119492e0e71cc4e6405fcdeaf58f2", "v": "Raspber"}
+{"k": "dbbc9e6587d4c1a8c09b89e3c685e8e80c1ca34f", "v": "{\"Figs\": 57, \"Kiwis\": 40, \"Elderbe\": 48, \"Cherrie\": 73, \"Grapes\": 46, \"Apples\": 64, \"Papayas\": 92}"}
+{"k": "28a8c7fd1d97126091e7c85db5e58b4b4e1dfa19", "v": "Cherrie"}
+{"k": "f1e17fae1ac8019f76b982527206924e77b727d3", "v": "Apples"}
+{"k": "877b2bd95a603f1825b76e28c34455a1dc72d593", "v": "Papayas"}
+{"k": "509a1afb4f2081fcb9a8f95d8ab0527748ccb141", "v": "```json\n{\"Honeydew\": 50.4, \"Nectarin\": 43.1, \"Oranges\": 41.5, \"Tangerin\": 33.6, \"Bananas\": 74.2, \"Kiwis\": 18.9, \"Grapes\": 46.8, \"Apples\": 90.5}\n```"}
+{"k": "b8dc6899766714e313d8e7140c8bf11600d79ec5", "v": "Apples"}
+{"k": "1cf0ef130dc786f3ae0608ef755a264b6d134721", "v": "Apples"}
+{"k": "fd5c4040543f13c0c9c81c180bc751c5770b9a2b", "v": "Bananas"}
+{"k": "dfb9e63235f2b0ca4e842b551aeb14beecf09cd4", "v": "```json\n{\"Lemons\": 54.8, \"Papayas\": 91.2, \"Dates\": 52.8, \"Apples\": 36.6, \"Cherries\": 40.2, \"Nectarin\": 74.5, \"Tangerin\": 25.5, \"Raspberr\": 18.0}\n```"}
+{"k": "8f98a192b1058f4b78629efa86fd0a4272597600", "v": "Raspberr"}
+{"k": "245ce448525cd641f26b7c7a42f883bc3962a92f", "v": "Raspberr"}
+{"k": "e740dc32ca5b940cec31a239c561465f692fcb9f", "v": "Tangerin"}
+{"k": "809c53fd454cd6ef7bad951aaac641209c4ec2b1", "v": "```json\n{\"Kiwis\": 21.6, \"Bananas\": 26.8, \"Apples\": 81.3, \"Oranges\": 30.1, \"Lemons\": 21.2, \"Nectarin\": 99.6, \"Grapes\": 60.5, \"Honeydew\": 24.3}\n```"}
+{"k": "f70201aa9eaf484ad9bcef498169e0f8e644e858", "v": "Apples"}
+{"k": "d2d0f79a5135a6bf21086067ca49ca903806b637", "v": "Grapes"}
+{"k": "a5b3507866c4a5bb75945946fd22d717a35e2db4", "v": "Nectarin"}
+{"k": "4ff9e14f03fedc926cbe16f5fe9fce6ab27defeb", "v": "```json\n{\"Figs\": 59.4, \"Oranges\": 29.4, \"Lemons\": 45.9, \"Kiwis\": 98.2, \"Grapes\": 39.1, \"Raspberr\": 80.0, \"Nectarin\": 68.8, \"Strawber\": 72.1}\n```"}
+{"k": "abfc26ca0c9d55c7ea4d77d7f58732b348744ad8", "v": "5"}
+{"k": "0debdc8374a842d25b2de3113c051092212c030d", "v": "4"}
+{"k": "f0fd937b9fb7e2b5ac62a6d61b0b042253cd4473", "v": "```json\n{\"Mangoes\": 21.28, \"Kiwis\": 45.74, \"Tangerin\": 81.38, \"Lemons\": 66.76, \"Quinces\": 29.79, \"Cherries\": 23.4, \"Honeydew\": 47.07, \"Elderber\": 19.15}\n```"}
+{"k": "f1bd504881a18380dd47d3cc4712aa80af4ddddc", "v": "No"}
+{"k": "58e700e40a0bd0d782eac8a25d10f2ff49434f43", "v": "No"}
+{"k": "3c6588504d3347c09f177f4b8ff4e04e4d60b41b", "v": "Yes"}
+{"k": "29fd6c4ca54e22ba0b325d5fe746116f4548bc40", "v": "```json\n{\"Grapes\": 24.13, \"Tangerin\": 83.74, \"Bananas\": 18.79, \"Dates\": 44.75, \"Honeydew\": 50.41, \"Papayas\": 54.77, \"Figs\": 43.83, \"Elderber\": 68.9}\n```"}
+{"k": "2422a022142c5d8dcb00fd8b5373724d6dbd2d25", "v": "Tangerin"}
+{"k": "f71c11933a7ceefe7d5bb64b2fad09a50c5a6b2f", "v": "Tangerin"}
+{"k": "13615677786675e176dce153608b2587683f1f83", "v": "Elderber"}
+{"k": "4c65faa947105f214407578d1ca97ae858366826", "v": "```json\n{\"Figs\": 21.61, \"Elderber\": 73.57, \"Cherries\": 15.65, \"Nectarin\": 98.15, \"Kiwis\": 80.08, \"Raspberr\": 70.83, \"Oranges\": 44.83, \"Tangerin\": 62.72}\n```"}
+{"k": "feb0c83146c08ef5d77e63cf18c6679d7d66eebc", "v": "Cherries"}
+{"k": "65a4c1d097efdf6ce156f6a2a364a13d0f7d6d04", "v": "Cherries"}
+{"k": "66db4c8842249c9a9f0595fed43c8cda14e09985", "v": "Figs"}
+{"k": "4e57c5dc908a920522409f7d82d7acb93acbf2d5", "v": "```json\n{\"Elderber\": 100, \"Nectarin\": 59.5, \"Strawber\": 66.8, \"Grapes\": 22.0, \"Bananas\": 50.4, \"Kiwis\": 29.6, \"Dates\": 82.0, \"Figs\": 58.8}\n```"}
+{"k": "f034937ad959b8bd4593b8a36f94c682cf3f5792", "v": "Dates"}
+{"k": "db244288b248b6501b6d5a5dec4b1f88309dbc60", "v": "Strawber"}
+{"k": "0cd5dc7cde004037a1ce87722a49266b9b0be0ab", "v": "Elderber"}
+{"k": "80ae39b6525293725bb21a76dab39a11e0b90ee8", "v": "```json\n{\"Figs\": 44.75, \"Kiwis\": 37.33, \"Tangerine\": 74.55, \"Nectarine\": 36.31, \"Cherries\": 35.15, \"Raspberri\": 50.48, \"Quinces\": 33.37, \"Papayas\": 87.71, \"Apples\": 56.12}\n```"}
+{"k": "ba50bc2e6c9ab6491ca7c802362077823bb13046", "v": "Papayas"}
+{"k": "90396da16dd48505ea7427b915c21e8222cf3472", "v": "Papayas"}
+{"k": "b6405c9c7e14f44db88e29a4e1ae32941b674525", "v": "Tangerine"}
+{"k": "7a07dc14da9d97d54106739906ce8cfa06ea4cf9", "v": "```json\n{\"Mangoes\": 48.33, \"Figs\": 53.64, \"Apples\": 82.12, \"Tangerine\": 28.18, \"Quinces\": 68.08, \"Kiwis\": 49.67, \"Papayas\": 96.69, \"Honeydew\": 44.5, \"Cherries\": 36.09}\n```"}
+{"k": "bbf2cbacb828a167a2711261f5c15843df2285a8", "v": "Tangerine"}
+{"k": "9717531fcfbbc1ea586fd20bdf2ad2b1e7dfd715", "v": "Tangerine"}
+{"k": "b2058e5d8cd981dd81f2e48f8aaa9b5138857757", "v": "Cherries"}
+{"k": "67cf984cfd592bf8613f5070641d791f3f26a4af", "v": "```json\n{\"Figs\": 83.5, \"Dates\": 98.6, \"Apples\": 43.6, \"Mangoes\": 24.1, \"Nectarine\": 66.8, \"Tangerine\": 26.6, \"Elderberr\": 20.1, \"Raspberri\": 72.8, \"Oranges\": 67.1}\n```"}
+{"k": "c82a185cd99ac54d20fcabe0b10cf482cb4673be", "v": "Figs"}
+{"k": "9d5fa50ee6a74588c1842276e5c26a35baffaeb3", "v": "Oranges"}
+{"k": "c0081d8e71ad5e9a3cc196899dbdf59aa1a8281f", "v": "Dates"}
+{"k": "544d843a423275e2a34f7367a1f765d05783d8db", "v": "```json\n{\"Lemons\": 78.5, \"Tangerine\": 66.1, \"Kiwis\": 29.5, \"Dates\": 22.4, \"Grapes\": 25.1, \"Figs\": 84.6, \"Honeydew\": 99.8, \"Apples\": 47.1, \"Mangoes\": 40.1}\n```"}
+{"k": "6719251273b2653f0e06e962a9446c8b3a485806", "v": "3"}
+{"k": "7124b89b07e5dfab50522c725f341659a7872b89", "v": "3"}
+{"k": "08487caadad9c2870410ca58fcdc72ed2631d587", "v": "```json\n{\"Strawberr\": 62, \"Kiwis\": 69.5, \"Raspberri\": 81.5, \"Honeydew\": 54.5, \"Papayas\": 63.5, \"Figs\": 27.5, \"Elderberr\": 28.5, \"Grapes\": 57, \"Lemons\": 49.5}\n```"}
+{"k": "6205f8cce566112e85436bc12ddbc404b969b018", "v": "Yes"}
+{"k": "a701ac8385ae368f91d2ef1f25fb5a06cfd35f68", "v": "Yes"}
+{"k": "77bb6d7de80b714bd0a4793ea8818aece19b3b21", "v": "No"}
+{"k": "8734551790a6f1c50ff69798b5db1224ecd4e7a3", "v": "```json\n{\"Grapes\": 59.9, \"Lemons\": 61.2, \"Papayas\": 96.2, \"Quinces\": 75.1, \"Nectarine\": 81.5, \"Honeydew\": 47.7, \"Dates\": 19.9, \"Strawberr\": 61.8, \"Raspberri\": 71.9}\n```"}
+{"k": "8bb8addfd88908dfac61c463a254725b8d13469b", "v": "Papayas"}
+{"k": "a18c69acbe5cd87e5fb57d98214fcfe8cd160684", "v": "Papayas"}
+{"k": "4f2b4a8e6530826f53abfaa8c35e53ffaec92877", "v": "Nectarine"}
+{"k": "63025018ef32a478ea9f96620ac6241797486ef1", "v": "```json\n{\"Bananas\": 16.4, \"Apples\": 78.1, \"Oranges\": 91.9, \"Cherries\": 70.9, \"Strawberr\": 71.7, \"Mangoes\": 22.8, \"Papayas\": 70.5, \"Elderberr\": 64.0, \"Honeydew\": 39.5}\n```"}
+{"k": "cda74ee9830c052c30d6e11555a7fea43ca82d46", "v": "Bananas"}
+{"k": "013619b710a65425f7968424a92e99794e92d8fe", "v": "Bananas"}
+{"k": "41ef5db3c779d84f1e6b9225f65f574eb30d5400", "v": "Mangoes"}
+{"k": "56b14f28445f7d036059d72d4f9d7659c6dafb7f", "v": "```json\n{\"Nectarine\": 48.33, \"Lemons\": 21.67, \"Mangoes\": 22.82, \"Grapes\": 75.38, \"Strawberr\": 26.67, \"Oranges\": 88.21, \"Quinces\": 47.69, \"Raspberri\": 64.1, \"Kiwis\": 53.08}\n```"}
+{"k": "b41ef9fb775df5f1cebdbb5ee2a2698f089725dd", "v": "Grapes"}
+{"k": "b5efdf24b4f238a169f15a233559a6098237e582", "v": "Kiwis"}
+{"k": "04ac4d229d6ce0d91c0bf4e01a326426ee3f21e8", "v": "Oranges"}
+{"k": "113ca2ad9753cec2d37ad43dc58a79f567ad086c", "v": "```json\n{\"Mangoes\": "}
+{"k": "a5aeddac06c80941987f6113c51452df2dab0206", "v": "Apples"}
+{"k": "0bf4875cc1db3b7f23549fca1913aff6238906ee", "v": "Apples"}
+{"k": "a762e6f083485b29a4de526a070c1bf816bba348", "v": "Kiwis"}
+{"k": "4178dbf575b0ca5d93430fe1c21a3f76ed649033", "v": "{\"Dates\": 31.4, \"Mangoes\": 42.1, \"Nectarines\": 51.3, \"Raspberrie\": 41.5, \"Strawberri\": 23.3, \"Cherries\": 59.5, \"Papayas\": 32.5, \"Figs\": 73.6, \"Bananas\": 66.4, \"Quinces\": 83.7}"}
+{"k": "5b4c80e228dd35b60377b4c126f50a21e94a50b9", "v": "Strawberri"}
+{"k": "2b68a539376c631829b728d60e89141a9fe101b6", "v": "Strawberri"}
+{"k": "e0965be364645825aeb0df075e8a40f9e705c69e", "v": "Dates"}
+{"k": "924cd170d4586efee3614969b25d9341e0f61b60", "v": "```json\n{\"Tangerines\": 48, \"Strawberri\": 65, \"Apples\": 84, \"Quinces\": 72, \"Bananas\": 40, \"Mangoes\": 96, \"Lemons\": 33, \"Oranges\": 60, \"Elderberri\": 19, \"Honeydew\": 35}\n```"}
+{"k": "7f8a0ef6b474dba3d1d636fae91a073910729209", "v": "Apples"}
+{"k": "e556c9dc0840de2b26a30f38cfb46ca5b6abd94e", "v": "Apples"}
+{"k": "cfab0ed4e216c6f8eb449e60aee602dc50c8650d", "v": "Mangoes"}
+{"k": "b704e558b6532e77bcf6cca0c66b60912fcf164e", "v": "{\"Dates\": 71.32, \"Raspberrie\": 50.84, \"Cherries\": 66.86, \"Elderberri\": 19.98, \"Grapes\": 87.05, \"Nectarines\": 76.5, \"Quinces\": 33.31, \"Strawberri\": 69.34, \"Lemons\": 20.47, \"Mangoes\": 66.11}"}
+{"k": "b9c70510a9e2cedda90e817a727a5592c01c780b", "v": "6"}
+{"k": "0974d4545165cfd4d9023dc41ff7b6fd74633725", "v": "7"}
+{"k": "5a768f5356556eae464396fb1b907184487dc0b8", "v": "```json\n{\"Elderberri\": 42.1, \"Dates\": 73.9, \"Honeydew\": 34.6, \"Papayas\": 82.2, \"Strawberri\": 73.9, \"Quinces\": 93.1, \"Figs\": 59.4, \"Bananas\": 56.4, \"Tangerines\": 30.6, \"Appels\": 30.1}\n```"}
+{"k": "7c74c3c44bd12245868223a1c5f710bae0b3b081", "v": "No"}
+{"k": "afcbd8bac4ba1559d5cd584e2752adad3aea437e", "v": "No"}
+{"k": "0483683603e443a0265cbdf47c231d680e2e8fc7", "v": "Yes"}
+{"k": "cf6787bbeac004791a435b6afb414746860254b1", "v": "```json\n{\"Papayas\": 18, \"Strawberri\": 90, \"Kiwis\": 80, \"Raspberrie\": 64, \"Apples\": 23, \"Tangerines\": 23, \"Nectarines\": 54, \"Mangoes\": 24, \"Bananas\": 31, \"Elderberri\": 36}\n```"}
+{"k": "a395991abe69a080236434a02627f27d793eddd9", "v": "Strawberri"}
+{"k": "6a03adb0ea2993334c4679a5d4c116f191386004", "v": "Strawberri"}
+{"k": "f52cbd93510fdfe89c4156a82bd94c89e6f03ac0", "v": "Kiwis"}
+{"k": "26978d83f15fc4e9ca631d1bcd38e34bb648fe84", "v": "```json\n{\"Nectarines\": 63.87, \"Apples\": 61.59, \"Oranges\": 31.93, \"Strawberri\": 27.02, \"Cherries\": 69.46, \"Kiwis\": 86.44, \"Raspberrie\": 36.85, \"Grapes\": 75.71, \"Dates\": 44.02, \"Lemons\": 46.12}\n```"}
+{"k": "64e7dced519834c2e6f1f1b152aa0221508076b6", "v": "Strawberri"}
+{"k": "c2cc57fd353b5eb92bee486d7186f2dd4cef22a9", "v": "Strawberri"}
+{"k": "b5050605752eaf37433ead65cd27e3518a961bb6", "v": "Oranges"}
+{"k": "13ca22d7f928a28967c0bed2f690506bb65272d9", "v": "```json\n{\"Tangerines\": 31, \"Nectarines\": 89, \"Kiwis\": 31, \"Raspberrie\": 43, \"Papayas\": 39, \"Mangoes\": 79, \"Bananas\": 42, \"Figs\": 60, \"Lemons\": 29, \"Cherries\": 49}\n```"}
+{"k": "bdd99cff69c1d3c965516fe65573aefce6e9a96a", "v": "Mangoes"}
+{"k": "9b231384ec4a60e70956cb1afde19789257d17bb", "v": "Mangoes"}
+{"k": "003a3ede4589c5947fae0469a3f2eb94f8a0b0f6", "v": "Nectarines"}
+{"k": "8235d806b23faf745efcda3383f11aa63b61b5aa", "v": "{\"Nectarines\": 61, \"Bananas\": 74, \"Mangoes\": 33, \"Strawberri\": 45, \"Figs\": 48, \"Kiwis\": 28, \"Grapes\": 67, \"Quinces\": 67, \"Dates\": 82, \"Cherries\": 47, \"Apples\": 43, \"Honeydew\": 18}"}
+{"k": "a9ba9c26613cf17e16ff2a44d675ef5dce883831", "v": "Dates"}
+{"k": "06303a50d4948c6052c922aee0bb551ef00b6d58", "v": "Dates"}
+{"k": "2a2bedfc7a225cf8db25be16796e90716707fcca", "v": "Bananas"}
+{"k": "618b106370a81cdf1af6a4ff95a8921cf115c098", "v": "```json\n{\"Lemons\": 69.15, \"Grapes\": 25.96, \"Papayas\": 51.57, \"Oranges\": 60.59, \"Honeydew\": 56.63, \"Nectarines\": 22.31, \"Dates\": 89.28, \"Elderberri\": 60.59, \"Apples\": 98.05, \"Tangerines\": 73.68, \"Cherries\": 75.73, \"Figs\": 63.81}\n```"}
+{"k": "24a105a1fde798615bdc127e7a0205298ce6b5dc", "v": "Nectarines"}
+{"k": "a4d12b4e341f4dcd11ead4adf015497066759540", "v": "Nectarines"}
+{"k": "1fd4d8e3fdff7583bc1c9d11331ee7667bdfb2de", "v": "Grapes"}
+{"k": "47fcc116d5e1f790e38c696ba8226206fc60ed0e", "v": "```json\n{\"Tangerines\": 63.5, \"Honeydew\": 18.2, \"Oranges\": 89.1, \"Lemons\": 33.6, \"Strawberri\": 81.0, \"Raspberrie\": 54.5, \"Mangoes\": 72.8, \"Cherries\": 23.2, \"Dates\": 47.7, \"Figs\": 27.7, \"Kiwis\": 45.9, \"Papayas\": 31.4}\n```"}
+{"k": "a86b5a188b62913503617ed70bcea5f39132f2b7", "v": "Strawberri"}
+{"k": "de3d2dfec55176e1fac204fdecee35b7534d37e0", "v": "Strawberri"}
+{"k": "8fed6c56e14e11a8405da9f8a6d2d19b8cbf230a", "v": "Oranges"}
+{"k": "a7dbd6607fbbd8a96468d7ba4d01cb70c0be25f9", "v": "```json\n{\"Honeydew\": 43, \"Raspberrie\": 61, \"Oranges\": 30, \"Elderberri\": 48, \"Cherries\": 84, \"Quinces\": 52, \"Figs\": 32, \"Bananas\": 41, \"Apples\": 72, \"Strawberri\": 53, \"Mangoes\": 92, \"Papayas\": 73}\n```"}
+{"k": "0e79dbeaaba7e09e6622893c8028a212313f83f7", "v": "9"}
+{"k": "91dee885e93bae61a5fc9db8d706677f883b0b79", "v": "10"}
+{"k": "da627b2f3361fe4bc0cb2e4899d1ddd602d843f1", "v": "{\"Raspberrie\": 62, \"Strawberri\": 19, \"Figs\": 67, \"Dates\": 68, \"Mangoes\": 55, \"Papayas\": 57, \"Oranges\": 76, \"Lemons\": 85, \"Kiwis\": 54, \"Bananas\": 27, \"Elderberri\": 94, \"Nectarines\": 68}"}
+{"k": "314f38701042ab9bd11e14abe650ab8bb810c797", "v": "Yes"}
+{"k": "8f078fc7a3e3f4083520b6f3d10b0bb98feec0ee", "v": "Yes"}
+{"k": "b48649644d42712a20651f2493b534adc0026574", "v": "No"}
+{"k": "badf466c61c98aff939ee5b00964614a0f3bfc5d", "v": "```json\n{\"Elderberri\": 60, \"Nectarines\": 61, \"Oranges\": 32, \"Cherries\": 80, \"Grapes\": 56, \"Raspberrie\": 30, \"Honeydew\": 88, \"Lemons\": 38, \"Apples\": 34, \"Kiwis\": 42, \"Quinces\": 36, \"Mangoes\": 65}\n```"}
+{"k": "2da02463507b54c8caf7c3ba8560bd84250592ee", "v": "Honeydew"}
+{"k": "3cebb6b47259c337a48dc67723480f5e61a00700", "v": "Honeydew"}
+{"k": "7204db3aa41bb98d25a5c68fc6299e566ffb58a9", "v": "Cherries"}
+{"k": "534840de4941accf0d6b5245aeb72883ea5c373b", "v": "```json\n{\"Bananas\": 77.26, \"Raspberrie\": 24.85, \"Papayas\": 29.07, \"Honeydew\": 32.96, \"Lemons\": 60.03, \"Grapes\": 98.2, \"Figs\": 75.31, \"Elderberri\": 15.93, \"Oranges\": 74.95, \"Quinces\": 89.2, \"Dates\": 73.54, \"Cherries\": 49.33}\n```"}
+{"k": "761e8be1fb4d4b5c7f26d007f740cbc8178db1fd", "v": "Elderberri"}
+{"k": "310adfd6140ca2373eb48df96bf5e7f669523a51", "v": "Elderberri"}
+{"k": "91f1237e54e38bffb3967da6373194e7119f9bb7", "v": "Raspberrie"}
+{"k": "d368671e20bdf7ebc074462c00bf9e532ebf5b20", "v": "```json\n{\"Quinces\": 55, \"Cherries\": 63, \"Elderberri\": 54, \"Nectarines\": 85, \"Grapes\": 93, \"Lemons\": 59, \"Dates\": 63, \"Papayas\": 58, \"Bananas\": 33, \"Apples\": 63, \"Kiwis\": 43, \"Honeydew\": 18}\n```"}
+{"k": "2deb12c8aafaaa98d2228f4d9c3927841828f5ac", "v": "Nectarines"}
+{"k": "0e919787b03196ae2e2f54b10dcff5ea0e42734d", "v": "Cherries"}
+{"k": "0c4233a43007e90fda79c5e680f3c878919df0f0", "v": "Grapes"}
+{"k": "8e31bb61a0e123903bece0cde5ec6567e05f0728", "v": "```json\n{\"Nectarines\": 41, \"Mangoes\": 93, \"Bananas\": 79, \"Kiwis\": 100, \"Cherries\": 19, \"Grapes\": 21, \"Honeydew\": 38, \"Papayas\": 42, \"Tangerines\": 48, \"Figs\": 44, \"Lemons\": 20, \"Dates\": 92, \"Apples\": 96}\n```"}
+{"k": "f348b1af6330bc552cf5556b386b27bbeddfe22e", "v": "Kiwis"}
+{"k": "1ea9d2a8cbf85c763de50b6957cc48fba077d7b5", "v": "Kiwis"}
+{"k": "1ca18d0ba3e56de8d4b76ef23abd132bd76bb2ac", "v": "Mangoes"}
+{"k": "d3c872cc64c6155ecdd2ff91917cf94ba02d56a6", "v": "```json\n{\"Bananas\": 54, \"Lemons\": 85, \"Kiwis\": 91, \"Tangerines\": 40, \"Strawberrie\": 20, \"Elderberrie\": 53, \"Papayas\": 64, \"Nectarines\": 62, \"Raspberries\": 66, \"Apples\": 33, \"Oranges\": 64, \"Honeydew\": 44, \"Figs\": 78}\n```"}
+{"k": "4a79a08dca102eee65f885440c6b7c1a56190dbe", "v": "Strawberrie"}
+{"k": "38ae642744ba9998e1ec345b15f180b08454360c", "v": "Strawberrie"}
+{"k": "290fb9c0c407a0a2b59d3c454b070a81c2686cdc", "v": "Apples"}
+{"k": "0251957955aa9ecef22be5a84f78e85e2e22d96b", "v": "```json\n{\"Kiwis\": 51, \"Nectarines\": 18, \"Elderberrie\": 56, \"Grapes\": 60, \"Figs\": 75, \"Strawberrie\": 46, \"Lemons\": 26, \"Oranges\": 46, \"Dates\": 26, \"Bananas\": 61, \"Honeydew\": 44, \"Apples\": 42, \"Papayas\": 81}\n```"}
+{"k": "9f58c59034e520058f7b25e03a895035446fd008", "v": "Papayas"}
+{"k": "8beebd87253ca79c2eabffc7be678620360a7bd3", "v": "Figs"}
+{"k": "6388f9d717aae67944da283a59e2406ce8183405", "v": "Papayas"}
+{"k": "e5e9f9d008d2f20867a7873000e1875be7123299", "v": "```json\n{\"Apples\": 16, \"Bananas\": 46, \"Kiwis\": 97, \"Lemons\": 57, \"Dates\": 40, \"Quinces\": 43, \"Oranges\": 57, \"Nectarines\": 27, \"Raspberries\": 66, \"Papayas\": 48, \"Elderberrie\": 78, \"Mangoes\": 91, \"Honeydew\": 40}\n```"}
+{"k": "929138ea713ea0185e673535d1886d3a904d3ef4", "v": "10"}
+{"k": "81ee86d4aa071daa8ea77419440bedc1d17949fc", "v": "11"}
+{"k": "4b1b0d16fd1d78ca52c7e3673611728263236bee", "v": "```json\n{\"Quinces\": 86, \"Raspberries\": 22, \"Tangerines\": 50, \"Papayas\": 24, \"Apples\": 26, \"Elderberrie\": 15, \"Honeydew\": 46, \"Bananas\": 72, \"Strawberrie\": 51, \"Lemons\": 72, \"Kiwis\": 82, \"Nectarines\": 37, \"Cherries\": 24}\n```"}
+{"k": "96cb76b2d78e26cba60d39e3f6c5773ca2c2e317", "v": "No"}
+{"k": "dd10d249bd7a356781400552f319f288657ea2c9", "v": "No"}
+{"k": "78d22ba2d9a6d22f7dfc4520e3a2216bd9869cf5", "v": "Yes"}
+{"k": "ce720e53b42d927c77b81931a5a8ddfb183e3d72", "v": "```json\n{\"Nectarines\": 51, \"Quinces\": 97, \"Bananas\": 58, \"Elderberrie\": 51, \"Raspberries\": 75, \"Kiwis\": 57, \"Apples\": 30, \"Dates\": 58, \"Figs\": 72, \"Strawberrie\": 44, \"Tangerines\": 48, \"Lemons\": 92, \"Cherries\": 83}\n```"}
+{"k": "8de90323261eec1a1e08b006d61f9ba14140464e", "v": "Quinces"}
+{"k": "be912629a1696a161cfb13be16882805a3f77e47", "v": "Quinces"}
+{"k": "8ae77c3a4cf78f462a5919e98098811d7f11c135", "v": "Lemons"}
+{"k": "633bd0f167072b0603fa802db059f459d315510c", "v": "```json\n{\"Cherries\": 18, \"Oranges\": 87, \"Mangoes\": 65, \"Tangerines\": 29, \"Papayas\": 52, \"Apples\": 82, \"Honeydew\": 44, \"Bananas\": 72, \"Nectarines\": 44, \"Lemons\": 16, \"Strawberrie\": 49, \"Figs\": 57, \"Quinces\": 55}\n```"}
+{"k": "2b02a9655475f11c9944648af3fac23a085a0bd6", "v": "Lemons"}
+{"k": "b23782ea2f25ecfe3af53e02929796eb6e8c1bcc", "v": "Lemons"}
+{"k": "cf37eaeae3ec209fe44daa0219a4900ab4c26b29", "v": "Cherries"}
+{"k": "900ff0de4710f97f451d1afd52cff2c2ddcf5963", "v": "```json\n{\"Mangoes\": 29, \"Dates\": 53, \"Grapes\": 60, \"Nectarines\": 90, \"Strawberrie\": 27, \"Tangerines\": 33, \"Figs\": 25, \"Apples\": 21, \"Raspberries\": 18, \"Quinces\": 74, \"Cherries\": 47, \"Kiwis\": 40, \"Bananas\": 85}\n```"}
+{"k": "c802e1d963649154bfa1a286472da0b3b3afec35", "v": "Bananas"}
+{"k": "5aee27be7dbc402f9c47077c281da7b4094e5e8f", "v": "Bananas"}
+{"k": "a17098d7e68693ef522eb3747feaf0b58a8f5838", "v": "Nectarines"}
+{"k": "2b24c395b005b07cf7ce6211b29f6ec7c0d41271", "v": "{\"Lemons\": 60, \"Bananas\": 85, \"Dates\": 68, \"Nectarines\": 52, \"Apples\": 35, \"Mangoes\": 52, \"Oranges\": 61, \"Papayas\": 36, \"Elderberries\": 36, \"Kiwis\": 71, \"Figs\": 88, \"Strawberries\": 15, \"Quinces\": 49, \"Tangerines\": 75}"}
+{"k": "bfeaff8700a676b42a329e992188aba5495bf2bf", "v": "Figs"}
+{"k": "763152625ac54b0cdaaef1ef09a826f9f7b5303d", "v": "Figs"}
+{"k": "66e8e18e8ef0691009c7b6db91f0cd25eabad21c", "v": "Bananas"}
+{"k": "ceccaea50ad23be9508e846ecd3b7b797f5f1f94", "v": "```json\n{\"Nectarines\": 65, \"Cherries\": 37, \"Dates\": 22, \"Grapes\": 27, \"Lemons\": 42, \"Quinces\": 55, \"Mangoes\": 69, \"Bananas\": 90, \"Kiwis\": 69, \"Elderberries\": 47, \"Strawberries\": 87, \"Apples\": 35, \"Honeydew\": 74, \"Oranges\": 57}\n```"}
+{"k": "e1d1d737179da7150e425be2cd0aaaa37618d60f", "v": "Dates"}
+{"k": "b85c8feef0da7ed26aa7238c68e70e449fd542fe", "v": "Dates"}
+{"k": "526c8b37a5bb5fe9f4d399a5c67043a8644d6496", "v": "Grapes"}
+{"k": "05702a33a10ed4e1e237318ea76d4925082cd883", "v": "```json\n{\"Oranges\": 56.4, \"Honeydew\": 45.6, \"Dates\": 82.6, \"Lemons\": 30.1, \"Apples"}
+{"k": "db7fbb6cd31e9dc8579937cef420e959abbe3265", "v": "Raspberries"}
+{"k": "4d77895018058c575503abf2206079e194bd71a6", "v": "Raspberries"}
+{"k": "e23acb4df929e9a023a7df9574811ac1738a8bdb", "v": "Cherries"}
+{"k": "86e1563cb287bb3284419a6ef27fe72e99dffdfc", "v": "```json\n{\"Grapes\": 69, \"Apples\": 80, \"Papayas\": 45, \"Cherries\": 70, \"Tangerines\": 40, \"Raspberries\": 71, \"Elderberries\": 50, \"Honeydew\": 72, \"Nectarines\": 22, \"Mangoes\": 68, \"Quinces\": 57, \"Dates\": 19, \"Lemons\": 77, \"Strawberries\": 26}\n```"}
+{"k": "b6444ae1236a270946787efc20c3b7346523ac7a", "v": "6"}
+{"k": "8bc7dbfe0bdcbbe1f507a92253e37b42cd6f0b04", "v": "7"}
+{"k": "b02b79d762dd0f5b653a3193f72f9163fd9679c6", "v": "```json\n{\"Raspberries\": 75, \"Cherries\": 71, \"Lemons\": 74, \"Nectarines\": 48, \"Papayas\": 69, \"Quinces\": 51, \"Grapes\": 86, \"Apples\": 41, \"Kiwis\": 33, \"Strawberries\": 63, \"Tangerines\": 70, \"Mangoes\": 73, \"Elderberries\": 24, \"Honeydew\": 84}\n```"}
+{"k": "c349289dbc59f917f45cc86dbf7672e5e7fa26c4", "v": "No"}
+{"k": "cc444d8f629d7a0456518e8e3a234ad0bc55ccb0", "v": "No"}
+{"k": "0be2feff48475f9bd56618683cfc172fb1268514", "v": "Yes"}
+{"k": "a4388c714fa15bbd107e872d66b95c2ec6534b42", "v": "```json\n{\"Tangerines\": 55, \"Quinces\": 19, \"Cherries\": 77, \"Elderberries\": 20, \"Honeydew\": 44, \"Figs\": 56, \"Nectarines\": 87, \"Apples\": 79, \"Oranges\": 36, \"Kiwis\": 75, \"Bananas\": 44, \"Raspberries\": 23, \"Mangoes\": 89, \"Papayas\": 59}\n```"}
+{"k": "44b86e5a8671164a6afdcaf372515de293873f0c", "v": "Mangoes"}
+{"k": "a7f5e5ec2c2416dff25e1ef6096caa81c588cd50", "v": "Mangoes"}
+{"k": "93824d49003a6aeb391032abc45ddfef0d6e39c8", "v": "Nectarines"}
+{"k": "fd69769548f767ee99306e5ac15f1538625f2fe1", "v": "```json\n{\"Honeydew\": 23, \"Bananas\": 55, \"Figs\": 21, \"Mangoes\": 88, \"Oranges\": 86, \"Lemons\": 76, \"Quinces\": 25, \"Kiwis\": 18, \"Cherries\": 69, \"Papayas\": 29, \"Strawberries\": 35, \"Nectarines\": 39, \"Apples\": 39, \"Grapes\": 50}\n```"}
+{"k": "9d152c2223b4d8042373a3a3e2a61f2e1c2a804d", "v": "Kiwis"}
+{"k": "eab0fc540a8b1e23c6d4a0d185a0e65285247d14", "v": "Kiwis"}
+{"k": "15f3dbf515231f38392e0af1cf31b40337fbac10", "v": "Figs"}
+{"k": "098829514229f17ace097cf8e170ab7285d8c444", "v": "```json\n{\"Kiwis\": 40, \"Lemons\": 73, \"Elderberries\": 37, \"Tangerines\": 90, \"Cherries\": 93, \"Figs\": 77, \"Grapes\": 36, \"Raspberries\": 52, \"Honeydew\": 38, \"Papayas\": 24, \"Dates\": 24, \"Mangoes\": 82, \"Bananas\": 67, \"Apples\": 59}\n```"}
+{"k": "089bd842f6d1a80b27e5e14dbb0844a494dd83e0", "v": "Cherries"}
+{"k": "862e90a9e60d29e0ff4925491a3760e3fe36f4c5", "v": "Lemons"}
+{"k": "35a3f0f2a6b497876e2dba2d860bf5a054d931c9", "v": "Cherries"}

@@ -1,0 +1,150 @@
+{
+ "model": "mock-simulated-model",
+ "charts_evaluated": 200,
+ "api_failures_skipped": 0,
+ "tasks_rejected_by_verifier": {},
+ "verifier_pass_rate": 1.0,
+ "verifier_pass_rate_by_level": {
+  "1": 1.0,
+  "2": 1.0,
+  "3": 1.0,
+  "4": 1.0,
+  "5": 1.0,
+  "6": 1.0,
+  "7": 1.0,
+  "8": 1.0,
+  "9": 1.0,
+  "10": 1.0
+ },
+ "verifier_type": "blind pixel reader (axis, ticks and bars found from the image alone)",
+ "question_type_mix": {
+  "second_tallest": 42,
+  "tallest": 40,
+  "count_above": 40,
+  "compare": 40,
+  "shortest": 38
+ },
+ "variation": {
+  "distinct_bar_counts": 10,
+  "distinct_question_texts": 68
+ },
+ "difficulty_is_meaningful": {
+  "spearman_level_vs_main_task_correct": [
+   -0.511,
+   1.1324261383565619e-14
+  ],
+  "spearman_level_vs_reading_error": [
+   0.928,
+   9.633444140644658e-87
+  ],
+  "meaning": "negative rho on the first / positive on the second = higher level really is harder"
+ },
+ "failure_level_binary_search": {
+  "failure_level": 6,
+  "threshold": 0.75,
+  "levels_tested": {
+   "5": 0.75,
+   "6": 0.7,
+   "7": 0.7,
+   "8": 0.35,
+   "10": 0.35
+  },
+  "note": "binary search assumes accuracy falls roughly monotonically with level"
+ },
+ "failure_level_from_sweep": 8,
+ "failure_causes": {
+  "perception_fail": 37,
+  "shortcut_guess": 13
+ },
+ "unparsed_main_answers": 0,
+ "by_level": [
+  {
+   "level": 1,
+   "n": 20,
+   "perception": 1.0,
+   "main_task": 1.0,
+   "text_reasoning": 1.0,
+   "pair_consistency": 1.0
+  },
+  {
+   "level": 2,
+   "n": 20,
+   "perception": 0.9,
+   "main_task": 1.0,
+   "text_reasoning": 1.0,
+   "pair_consistency": 1.0
+  },
+  {
+   "level": 3,
+   "n": 20,
+   "perception": 0.45,
+   "main_task": 1.0,
+   "text_reasoning": 1.0,
+   "pair_consistency": 0.938
+  },
+  {
+   "level": 4,
+   "n": 20,
+   "perception": 0.05,
+   "main_task": 0.9,
+   "text_reasoning": 0.95,
+   "pair_consistency": 0.938
+  },
+  {
+   "level": 5,
+   "n": 20,
+   "perception": 0.0,
+   "main_task": 0.75,
+   "text_reasoning": 0.95,
+   "pair_consistency": 0.688
+  },
+  {
+   "level": 6,
+   "n": 20,
+   "perception": 0.0,
+   "main_task": 0.8,
+   "text_reasoning": 0.85,
+   "pair_consistency": 0.75
+  },
+  {
+   "level": 7,
+   "n": 20,
+   "perception": 0.05,
+   "main_task": 0.75,
+   "text_reasoning": 1.0,
+   "pair_consistency": 0.625
+  },
+  {
+   "level": 8,
+   "n": 20,
+   "perception": 0.0,
+   "main_task": 0.5,
+   "text_reasoning": 1.0,
+   "pair_consistency": 0.188
+  },
+  {
+   "level": 9,
+   "n": 20,
+   "perception": 0.0,
+   "main_task": 0.5,
+   "text_reasoning": 1.0,
+   "pair_consistency": 0.312
+  },
+  {
+   "level": 10,
+   "n": 20,
+   "perception": 0.0,
+   "main_task": 0.3,
+   "text_reasoning": 1.0,
+   "pair_consistency": 0.312
+  }
+ ],
+ "findings": [
+  "Main-task accuracy is 100% on easy charts (levels 1-3, n=60) and 43% on hard charts (levels 8-10, n=60).",
+  "Reading every bar value correctly (perception probe) succeeds on 78% of easy and 0% of hard charts.",
+  "The same questions asked on a clean text table are answered correctly 98% of the time, so the table-vs-image gap shows what vision adds to the difficulty.",
+  "Of 50 failures, the diagnosed causes are: perception fail 74%, shortcut guess 26%.",
+  "Hardest question type: second_tallest (62%); easiest: compare (98%).",
+  "Accuracy first drops below 75% at difficulty level 8 (sweep) / 6 (binary search)."
+ ]
+}

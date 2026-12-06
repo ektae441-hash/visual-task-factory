@@ -1,0 +1,13 @@
+{
+ "clean_charts_wrongly_rejected": "0/120",
+ "detection_rate_by_bar_error_in_axis_units": {
+  "1": 0.0,
+  "2": 0.0,
+  "3": 0.317,
+  "5": 1.0,
+  "8": 1.0,
+  "15": 1.0
+ },
+ "answer_flip_by_swapping_top_two_detected": "120/120",
+ "note": "axis range is 0-110; tolerance is 2.5 units"
+}

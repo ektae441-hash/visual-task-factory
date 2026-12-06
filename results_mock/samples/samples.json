@@ -1,0 +1,66 @@
+[
+ {
+  "image": "samples/L01_1000.png",
+  "level": 1,
+  "question": "Which bar is the tallest? Reply ONLY with the exact label.",
+  "correct_answer": "Papay",
+  "model_answer": "Papay",
+  "diagnosis": "ok"
+ },
+ {
+  "image": "samples/L01_1001.png",
+  "level": 1,
+  "question": "Which bar is the shortest? Reply ONLY with the exact label.",
+  "correct_answer": "Banan",
+  "model_answer": "Banan",
+  "diagnosis": "ok"
+ },
+ {
+  "image": "samples/L04_4000.png",
+  "level": 4,
+  "question": "Which bar is the tallest? Reply ONLY with the exact label.",
+  "correct_answer": "Raspber",
+  "model_answer": "Raspber",
+  "diagnosis": "ok"
+ },
+ {
+  "image": "samples/L04_4001.png",
+  "level": 4,
+  "question": "Which bar is the shortest? Reply ONLY with the exact label.",
+  "correct_answer": "Honeyde",
+  "model_answer": "Honeyde",
+  "diagnosis": "ok"
+ },
+ {
+  "image": "samples/L07_7000.png",
+  "level": 7,
+  "question": "Which bar is the tallest? Reply ONLY with the exact label.",
+  "correct_answer": "Apples",
+  "model_answer": "Apples",
+  "diagnosis": "ok"
+ },
+ {
+  "image": "samples/L07_7001.png",
+  "level": 7,
+  "question": "Which bar is the shortest? Reply ONLY with the exact label.",
+  "correct_answer": "Strawberri",
+  "model_answer": "Strawberri",
+  "diagnosis": "ok"
+ },
+ {
+  "image": "samples/L10_10000.png",
+  "level": 10,
+  "question": "Which bar is the tallest? Reply ONLY with the exact label.",
+  "correct_answer": "Figs",
+  "model_answer": "Figs",
+  "diagnosis": "ok"
+ },
+ {
+  "image": "samples/L10_10001.png",
+  "level": 10,
+  "question": "Which bar is the shortest? Reply ONLY with the exact label.",
+  "correct_answer": "Dates",
+  "model_answer": "Nectarines",
+  "diagnosis": "shortcut_guess"
+ }
+]
